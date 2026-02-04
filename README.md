@@ -8,22 +8,22 @@ The core objective was to transform "messy" real-world data into a structured fo
 1. Revenue Trends & Market Peak
 Analysis reveals that 2007 represented the historical revenue peak, followed by a sharp decline in 2009, aligning with the global financial crisis.
 
-	![Line chart](/pics/total_revenue_per_year_in_M_line_chart.png)
+	![Line](/images/total_revenue_per_year_in_M_line_chart.png)
 
 2. The "Power Buyer" Demographic
 Customers aged 36–42 are the most active buyers. This segment represents the highest density of purchases, suggesting a primary target for future marketing campaigns.
 
-	![Histogram](/pics/age_distribution_histogram.png)
+	![Histogram](/images/age_distribution_histogram.png)
 
 3. Regional Dominance (Pareto Analysis)
 The USA dominates sales volume. By applying a Pareto analysis to US states, we identified the "Vital Few" regions that drive 80% of the total domestic revenue.
 
-	![pareto](/pics/US_segmentation_by_state_pareto_diagram.png)
+	![pareto](/images/US_segmentation_by_state_pareto_diagram.png)
 
 4. Building Performance & Financing:
 Building 2 is the top performer in terms of volume. However, correlation analysis shows that Building 2 also has the highest percentage of mortgage-backed purchases, indicating higher sensitivity to interest rate changes.
 
-	![Stacked area](/pics/total_sales_per_year_per_building_stacked_area_chart.png)
+	![Stacked area](/images/total_sales_per_year_per_building_stacked_area_chart.png)
 
 ### 🛠 Technical Workflow & Features
 <details> <summary><b>Data Cleaning (Python & Pandas)</b></summary>
